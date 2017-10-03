@@ -7,3 +7,5 @@ Here're some papers about episodic future simulation:
 - <a href="http://rstb.royalsocietypublishing.org/content/364/1521/1263">The construction system of the brain</a> (Demis Hassabis, Eleanor A. Maguire, 2009)
 
 - <a href="http://www.sciencedirect.com/science/article/pii/S0896627312009919">The Future of Memory: Remembering, Imagining, and the Brain</a> (Daniel L.Schacter et al., 2012)
+
+- <a href="http://journals.sagepub.com/doi/abs/10.1111/j.1467-9280.1991.tb00174.x">Reflections of the Environment in Memory</a> (John R. Anderson, Lael J. Schooler, 1991)
