@@ -1,6 +1,8 @@
 Welcome to the hippocampus wiki!
 
-Here're some papers about episodic future simulation: 
+Here're some papers about...
+
+1. **episodic future simulation**: 
 
 - <a href="http://www.pnas.org/content/104/5/1726.full">Patients with hippocampal amnesia cannot imagine new experiences</a> (Demis Hassabis et al., 2007)
 
@@ -8,4 +10,10 @@ Here're some papers about episodic future simulation:
 
 - <a href="http://www.sciencedirect.com/science/article/pii/S0896627312009919">The Future of Memory: Remembering, Imagining, and the Brain</a> (Daniel L.Schacter et al., 2012)
 
+2. **hippocampus fills the "gaps" during prediction**
+- <a href="http://compmemweb.princeton.edu/wp/wp-content/uploads/2016/11/accessing-real-life-episodic-information-from-minutes-versus-hours-earlier-modulates-hippocampal-and-high-order-cortical-dynamics.pdf">Accessing Real-Life Episodic Information from Minutes versus Hours Earlier Modulates Hippocampal and High-Order Cortical Dynamics</a> (Chen et al., 2015): Cortical-hippocampus connectivity correlate with ISC 
+
+
+3. **other stuff**
 - <a href="http://journals.sagepub.com/doi/abs/10.1111/j.1467-9280.1991.tb00174.x">Reflections of the Environment in Memory</a> (John R. Anderson, Lael J. Schooler, 1991): Recently seen items are more likely to show up in recent future. This kind of environmental statistics might impose a soft constraint to the human memory system.
+
