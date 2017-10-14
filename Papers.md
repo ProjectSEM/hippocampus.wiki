@@ -13,7 +13,7 @@ Here're some papers about...
 2. **hippocampus fills the "gaps" during prediction**
 - <a href="http://compmemweb.princeton.edu/wp/wp-content/uploads/2016/11/accessing-real-life-episodic-information-from-minutes-versus-hours-earlier-modulates-hippocampal-and-high-order-cortical-dynamics.pdf">Accessing Real-Life Episodic Information from Minutes versus Hours Earlier Modulates Hippocampal and High-Order Cortical Dynamics</a> (Chen et al., 2015): Cortical-hippocampus connectivity correlate with ISC 
 
-3. episodic memory 
+3. **episodic memory **
 - <a href="https://arxiv.org/pdf/1703.01988.pdf">Neural Episodic Control</a>
 - <a href="https://arxiv.org/pdf/1606.04460.pdf"> Model-Free Episodic Control</a>
 
