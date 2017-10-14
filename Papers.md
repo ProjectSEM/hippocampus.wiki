@@ -13,9 +13,12 @@ Here're some papers about...
 2. **hippocampus fills the "gaps" during prediction**
 - <a href="http://compmemweb.princeton.edu/wp/wp-content/uploads/2016/11/accessing-real-life-episodic-information-from-minutes-versus-hours-earlier-modulates-hippocampal-and-high-order-cortical-dynamics.pdf">Accessing Real-Life Episodic Information from Minutes versus Hours Earlier Modulates Hippocampal and High-Order Cortical Dynamics</a> (Chen et al., 2015): Cortical-hippocampus connectivity correlate with ISC 
 
+3. episodic memory 
+- <a href="https://arxiv.org/pdf/1703.01988.pdf">Neural Episodic Control</a>
+- <a href="https://arxiv.org/pdf/1606.04460.pdf"> Model-Free Episodic Control</a>
 
-3. **other stuff**
+4. **other stuff**
 - <a href="http://journals.sagepub.com/doi/abs/10.1111/j.1467-9280.1991.tb00174.x">Reflections of the Environment in Memory</a> (John R. Anderson, Lael J. Schooler, 1991): Recently seen items are more likely to show up in recent future. This kind of environmental statistics might impose a soft constraint to the human memory system.
 
-4. **Q's extra read list**
+5. **Q's extra read list**
 - <a href="https://www.biorxiv.org/content/biorxiv/early/2017/09/06/185231.full.pdf"> The Sync/deSync model: How a synchronized hippocampus and a desynchronized neocortex code memories </a>
