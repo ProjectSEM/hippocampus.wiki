@@ -23,4 +23,9 @@ Here're some papers about...
 - <a href="http://journals.sagepub.com/doi/abs/10.1111/j.1467-9280.1991.tb00174.x">Reflections of the Environment in Memory</a> (John R. Anderson, Lael J. Schooler, 1991): Recently seen items are more likely to show up in recent future. This kind of environmental statistics might impose a soft constraint to the human memory system.
 
 
-
+5. **some classic papers**
+- <a href="http://onlinelibrary.wiley.com/doi/10.1002/(SICI)1098-1063(1996)6:4%3C347::AID-HIPO1%3E3.0.CO;2-I/epdf"> Interneurons of hippocampus </a>
+- <a href="http://onlinelibrary.wiley.com/doi/10.1002/hipo.450040319/epdf"> Computational analysis of the role of hippcampus in memory</a>
+- <a href="http://onlinelibrary.wiley.com/doi/10.1002/(SICI)1098-1063(1998)8:6%3C608::AID-HIPO3%3E3.0.CO;2-7/epdf">Functional Differentiation in the Hippocampus</a>
+- <a href="http://onlinelibrary.wiley.com/doi/10.1002/(SICI)1098-1063(1998)8:3%3C198::AID-HIPO2%3E3.0.CO;2-G/epdf">Episodic and Declarative Memory:Role of the Hippocampus</a>
+- <a href="http://www.cognitivemap.net/HCMpdf/HCMComplete.pdf">The hippocampus as a cognitive map</a>
