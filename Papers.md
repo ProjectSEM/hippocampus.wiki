@@ -40,3 +40,15 @@ Here're some papers about...
 - <a href="http://onlinelibrary.wiley.com/doi/10.1002/(SICI)1098-1063(1998)8:6%3C608::AID-HIPO3%3E3.0.CO;2-7/epdf">Functional Differentiation in the Hippocampus</a>
 - <a href="http://onlinelibrary.wiley.com/doi/10.1002/(SICI)1098-1063(1998)8:3%3C198::AID-HIPO2%3E3.0.CO;2-G/epdf">Episodic and Declarative Memory:Role of the Hippocampus</a>
 - <a href="http://www.cognitivemap.net/HCMpdf/HCMComplete.pdf">The hippocampus as a cognitive map</a>
+
+7. **Some models** 
+
+- <a href="http://www1.icsi.berkeley.edu/~shastri/psfiles/NC01Hippo.pdf">A computational model of episodic memory formation in the hippocampal system</a>
+
+- <a href="http://www.cell.com/trends/cognitive-sciences/pdf/S1364-6613(03)00105-0.pdf">Computational models of the hippocampal region: linking incremental learning and episodic memory</a>
+    - <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1626443/pdf/nihms13009.pdf">Implications for Prediction of Risk for Alzheimer’s Disease in Non-demented Elderly</a>
+
+- <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3824291/pdf/fncom-07-00161.pdf">A computational model for preplay in the hippocampus</a>
+
+- <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3939443/pdf/fnbeh-08-00062.pdf">Computational modeling and analysis of hippocampal-prefrontal information coding during a spatial decision-making task</a>
+
