@@ -10,6 +10,8 @@ Here're some papers about...
 
 - <a href="http://www.sciencedirect.com/science/article/pii/S0896627312009919">The Future of Memory: Remembering, Imagining, and the Brain</a> (Daniel L.Schacter et al., 2012)
 
+- <a href="https://arxiv.org/pdf/1707.06203.pdf">Imagination-Augmented Agents for Deep Reinforcement Learning</a> 
+
 2. **Hippocampus fills the "gaps" during prediction**
 - <a href="http://compmemweb.princeton.edu/wp/wp-content/uploads/2016/11/accessing-real-life-episodic-information-from-minutes-versus-hours-earlier-modulates-hippocampal-and-high-order-cortical-dynamics.pdf">Accessing Real-Life Episodic Information from Minutes versus Hours Earlier Modulates Hippocampal and High-Order Cortical Dynamics</a> (Chen et al., 2015): Cortical-hippocampus connectivity correlate with ISC 
     - <a href="https://www.biorxiv.org/content/biorxiv/early/2017/09/06/185231.full.pdf"> The Sync/deSync model: How a synchronized hippocampus and a desynchronized neocortex code memories </a> might be a good perspective to consider cortical-hippocampus connectivity. 
