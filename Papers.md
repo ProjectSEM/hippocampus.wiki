@@ -2,7 +2,7 @@ Welcome to the hippocampus wiki!
 
 Here're some papers about...
 
-1. **episodic future simulation** 
+1. **Episodic future simulation** 
 
 - <a href="http://www.pnas.org/content/104/5/1726.full">Patients with hippocampal amnesia cannot imagine new experiences</a> (Demis Hassabis et al., 2007)
 
@@ -10,27 +10,27 @@ Here're some papers about...
 
 - <a href="http://www.sciencedirect.com/science/article/pii/S0896627312009919">The Future of Memory: Remembering, Imagining, and the Brain</a> (Daniel L.Schacter et al., 2012)
 
-2. **hippocampus fills the "gaps" during prediction**
+2. **Hippocampus fills the "gaps" during prediction**
 - <a href="http://compmemweb.princeton.edu/wp/wp-content/uploads/2016/11/accessing-real-life-episodic-information-from-minutes-versus-hours-earlier-modulates-hippocampal-and-high-order-cortical-dynamics.pdf">Accessing Real-Life Episodic Information from Minutes versus Hours Earlier Modulates Hippocampal and High-Order Cortical Dynamics</a> (Chen et al., 2015): Cortical-hippocampus connectivity correlate with ISC 
     - <a href="https://www.biorxiv.org/content/biorxiv/early/2017/09/06/185231.full.pdf"> The Sync/deSync model: How a synchronized hippocampus and a desynchronized neocortex code memories </a> might be a good perspective to consider cortical-hippocampus connectivity. 
     - <a href="https://arxiv.org/abs/1312.6115">Neuronal Synchrony in Complex-Valued Deep Networks</a>: more about synchrony...
 
-3. **episodic memory**
+3. **Episodic memory**
 - <a href="https://arxiv.org/pdf/1703.01988.pdf">Neural Episodic Control</a>
 - <a href="https://arxiv.org/pdf/1606.04460.pdf"> Model-Free Episodic Control</a>
 
-4. CLS
+4. **Complementary Learning Systems**
 - <a href="https://web.stanford.edu/~jlmcc/papers/McCMcNaughtonOReilly95.pdf">Why There Are Complementary Learning Systems in the Hippocampus and Neocortex</a> (McClelland, et al., 1995)
 - <a href="http://onlinelibrary.wiley.com/doi/10.1111/j.1551-6709.2011.01214.x/epdf">Complementary Learning Systems</a> (O’Reilly, et al., 2014)
 - <a href="http://www.cell.com/trends/cognitive-sciences/pdf/S1364-6613(16)30043-2.pdf">What Learning Systems do Intelligent Agents Need? Complementary Learning Systems Theory Updated</a> (Kumaran, et al., 2016)
 - <a href="http://rstb.royalsocietypublishing.org/content/372/1711/20160049.long">Complementary learning systems within the hippocampus</a> (Schapiro, et al., 2016)
 
 
-5. **other stuff**
+5. **Other stuff**
 - <a href="http://journals.sagepub.com/doi/abs/10.1111/j.1467-9280.1991.tb00174.x">Reflections of the Environment in Memory</a> (John R. Anderson, Lael J. Schooler, 1991): Recently seen items are more likely to show up in recent future. This kind of environmental statistics might impose a soft constraint to the human memory system.
 
 
-6. **some classic papers**
+6. **Some classic papers**
 - <a href="http://onlinelibrary.wiley.com/doi/10.1002/(SICI)1098-1063(1996)6:4%3C347::AID-HIPO1%3E3.0.CO;2-I/epdf"> Interneurons of hippocampus </a>
 - <a href="http://onlinelibrary.wiley.com/doi/10.1002/hipo.450040319/epdf"> Computational analysis of the role of hippcampus in memory</a>
 - <a href="http://onlinelibrary.wiley.com/doi/10.1002/(SICI)1098-1063(1998)8:6%3C608::AID-HIPO3%3E3.0.CO;2-7/epdf">Functional Differentiation in the Hippocampus</a>
