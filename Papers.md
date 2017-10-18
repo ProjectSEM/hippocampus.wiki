@@ -23,6 +23,7 @@ Here're some papers about...
 
 
 3. **Episodic control and Schema**
+- <a href="http://papers.nips.cc/paper/3311-hippocampal-contributions-to-control-the-third-way.pdf">Hippocampal Contributions to Control: The Third Way</a>
 - <a href="https://arxiv.org/pdf/1703.01988.pdf">Neural Episodic Control</a>
 - <a href="https://arxiv.org/pdf/1606.04460.pdf"> Model-Free Episodic Control</a>
 - <a href="http://psycnet.apa.org/record/2004-12248-005">Doing Without Schema Hierarchies: A Recurrent Connectionist Approach to Normal and Impaired Routine Sequential Action</a>
