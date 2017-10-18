@@ -12,16 +12,21 @@ Here're some papers about...
 
 - <a href="https://arxiv.org/pdf/1707.06203.pdf">Imagination-Augmented Agents for Deep Reinforcement Learning</a> (Weber, et al., 2017)
 
-2. **Hippocampus fills the "gaps" during prediction**
+2. **Cortical-hippocampal interaction**
 
-- <a href="http://compmemweb.princeton.edu/wp/wp-content/uploads/2016/11/accessing-real-life-episodic-information-from-minutes-versus-hours-earlier-modulates-hippocampal-and-high-order-cortical-dynamics.pdf">Accessing Real-Life Episodic Information from Minutes versus Hours Earlier Modulates Hippocampal and High-Order Cortical Dynamics</a> (Chen et al., 2015): Cortical-hippocampus connectivity correlates with ISC 
+- <a href="http://compmemweb.princeton.edu/wp/wp-content/uploads/2016/11/accessing-real-life-episodic-information-from-minutes-versus-hours-earlier-modulates-hippocampal-and-high-order-cortical-dynamics.pdf">Accessing Real-Life Episodic Information from Minutes versus Hours Earlier Modulates Hippocampal and High-Order Cortical Dynamics</a> (Chen et al., 2015): Hippocampus fills the "gaps" during prediction. Cortical-hippocampus connectivity correlates with ISC 
 
     - <a href="https://www.biorxiv.org/content/biorxiv/early/2017/09/06/185231.full.pdf"> The Sync/deSync model: How a synchronized hippocampus and a desynchronized neocortex code memories </a> might be a good perspective to consider cortical-hippocampus connectivity. 
     - <a href="https://arxiv.org/abs/1312.6115">Neuronal Synchrony in Complex-Valued Deep Networks</a>: more about synchrony...
 
-3. **Episodic memory**
+- <a href="http://www.sciencedirect.com/science/article/pii/S0960982213006362">Interplay of Hippocampus and Prefrontal Cortex in Memory</a>
+
+
+3. **Episodic control and Schema**
 - <a href="https://arxiv.org/pdf/1703.01988.pdf">Neural Episodic Control</a>
 - <a href="https://arxiv.org/pdf/1606.04460.pdf"> Model-Free Episodic Control</a>
+- <a href="http://psycnet.apa.org/record/2004-12248-005">Doing Without Schema Hierarchies: A Recurrent Connectionist Approach to Normal and Impaired Routine Sequential Action</a>
+- <a href="http://www.pnas.org/content/107/16/7550.short">Persistent schema-dependent hippocampal-neocortical connectivity during memory encoding and postencoding rest in humans</a>
 
 4. **Complementary Learning Systems**
 - <a href="https://web.stanford.edu/~jlmcc/papers/McCMcNaughtonOReilly95.pdf">Why There Are Complementary Learning Systems in the Hippocampus and Neocortex</a> (McClelland, et al., 1995)
