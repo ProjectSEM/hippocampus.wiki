@@ -16,8 +16,10 @@ Here're some papers about...
 
 - <a href="http://compmemweb.princeton.edu/wp/wp-content/uploads/2016/11/accessing-real-life-episodic-information-from-minutes-versus-hours-earlier-modulates-hippocampal-and-high-order-cortical-dynamics.pdf">Accessing Real-Life Episodic Information from Minutes versus Hours Earlier Modulates Hippocampal and High-Order Cortical Dynamics</a> (Chen et al., 2015): Hippocampus fills the "gaps" during prediction. Cortical-hippocampus connectivity correlates with ISC 
 
-    - <a href="https://www.biorxiv.org/content/biorxiv/early/2017/09/06/185231.full.pdf"> The Sync/deSync model: How a synchronized hippocampus and a desynchronized neocortex code memories </a> might be a good perspective to consider cortical-hippocampus connectivity. 
-    - <a href="https://arxiv.org/abs/1312.6115">Neuronal Synchrony in Complex-Valued Deep Networks</a>: more about synchrony...
+    - <a href="https://www.biorxiv.org/content/biorxiv/early/2017/09/06/185231.full.pdf"> The Sync/deSync model: How a synchronized hippocampus and a desynchronized neocortex code memories </a> 
+        - might be a good perspective to consider cortical-hippocampus connectivity 
+    - <a href="https://arxiv.org/abs/1312.6115">Neuronal Synchrony in Complex-Valued Deep Networks</a>
+        - complex-valued units represent both firing rate + phase (controls synchronicity)
 
 - <a href="http://www.sciencedirect.com/science/article/pii/S0960982213006362">Interplay of Hippocampus and Prefrontal Cortex in Memory</a>
 
