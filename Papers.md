@@ -38,6 +38,10 @@ Here're some papers about...
 
 5. **Other stuff**
 - <a href="http://journals.sagepub.com/doi/abs/10.1111/j.1467-9280.1991.tb00174.x">Reflections of the Environment in Memory</a> (John R. Anderson, Lael J. Schooler, 1991): Recently seen items are more likely to show up in recent future. This kind of environmental statistics might impose a soft constraint to the human memory system.
+- <a href="https://arxiv.org/abs/1610.06258">Using Fast Weights to Attend to the Recent Past</a>
+    - equip an RNN with fast associative memory by doing outer product learning 
+    - simulation 1 is an elegant version role-filler binding problem 
+    - can we generalize this mechanism beyond "recent past"? 
 
 
 6. **Some classic papers**
