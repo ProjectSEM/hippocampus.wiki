@@ -51,7 +51,7 @@ Here're some papers about...
     - can we generalize this mechanism beyond "recent past"? 
 
 - Catastrophic Interference
-    - <a href="http://www.pnas.org/content/114/13/3521.full.pdf">Overcoming catastrophic forgetting in neural networks</a>
+    - <a href="http://www.pnas.org/content/114/13/3521.full.pdf">Overcoming catastrophic forgetting in neural networks</a> [<a href="https://github.com/ariseff/overcoming-catastrophic">code</a>]
     - <a href="http://www.sciencedirect.com/science/article/pii/S0079742108605368">Catastrophic Interference in Connectionist Networks: The Sequential Learning Problem</a>
     - <a href="http://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0105619&type=printable">Overcoming Catastrophic Interference in Connectionist Networks Using Gram-Schmidt Orthogonalization</a>
 
