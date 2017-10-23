@@ -10,7 +10,11 @@ Here're some papers about...
 
 - <a href="http://www.sciencedirect.com/science/article/pii/S0896627312009919">The Future of Memory: Remembering, Imagining, and the Brain</a> (Daniel L.Schacter et al., 2012)
 
+- <a href="https://www.nature.com/articles/nrn.2015.24.pdf">Anterior hippocampus: the anatomy of perception, imagination and episodic memory</a> (Zeidman & Maguire, 2015)
+
 - <a href="https://arxiv.org/pdf/1707.06203.pdf">Imagination-Augmented Agents for Deep Reinforcement Learning</a> (Weber, et al., 2017)
+
+
 
 2. **Cortical-hippocampal interaction**
 
