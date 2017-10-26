@@ -62,6 +62,10 @@ Here're some papers about...
 - Space
     - <a href="http://www.readcube.com/articles/10.1038/nn.4650">The hippocampus as a predictive map</a>
 
+- remapping
+    - <a href="http://www.sciencedirect.com/science/article/pii/S0166223608001677?via%3Dihub">Understanding memory through hippocampal remapping</a>
+        - could be related to "schema remapping"
+
 6. **Some classic papers**
 - <a href="http://onlinelibrary.wiley.com/doi/10.1002/(SICI)1098-1063(1996)6:4%3C347::AID-HIPO1%3E3.0.CO;2-I/epdf"> Interneurons of hippocampus </a>
 - <a href="http://onlinelibrary.wiley.com/doi/10.1002/hipo.450040319/epdf"> Computational analysis of the role of hippcampus in memory</a>
