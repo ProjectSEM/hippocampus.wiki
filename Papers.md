@@ -84,8 +84,17 @@ Here're some papers about...
 
 - <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3939443/pdf/fnbeh-08-00062.pdf">Computational modeling and analysis of hippocampal-prefrontal information coding during a spatial decision-making task</a>
 
-8. **Some labs**
+8. **Some people**
+
+- <a href="http://www.memorylab.org/page/publications/">Donna Rose Addis</a>
+
+- <a href="http://www.danielapalombo.ca/publications/">Daniela Palombo</a>
+
+- <a href="https://www.bumc.bu.edu/busm/profile/mieke-verfaellie/">Mieke H. Verfaellie</a>
+
+- <a href="https://scholar.google.com/citations?hl=en&user=BvqvoSgAAAAJ&view_op=list_works&sortby=pubdate">Daniel L. Schacter</a>
 
 - <a href="http://ski.clps.brown.edu/">Michael J. Frank</a>
 
 - <a href="http://www.cog.brown.edu/research/badrelab/research.html">David Badre</a>
+
