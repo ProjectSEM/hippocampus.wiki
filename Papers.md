@@ -94,6 +94,8 @@ Here're some papers about...
 
 - <a href="https://scholar.google.com/citations?hl=en&user=BvqvoSgAAAAJ&view_op=list_works&sortby=pubdate">Daniel L. Schacter</a>
 
+- <a href="http://www.felipedebrigard.com/publications.html">De Brigard</a>
+
 - <a href="http://ski.clps.brown.edu/">Michael J. Frank</a>
 
 - <a href="http://www.cog.brown.edu/research/badrelab/research.html">David Badre</a>
