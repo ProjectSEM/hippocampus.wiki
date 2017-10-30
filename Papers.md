@@ -84,3 +84,8 @@ Here're some papers about...
 
 - <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3939443/pdf/fnbeh-08-00062.pdf">Computational modeling and analysis of hippocampal-prefrontal information coding during a spatial decision-making task</a>
 
+8. **Some labs**
+
+- <a href="http://ski.clps.brown.edu/">Michael J. Frank</a>
+
+- <a href="http://www.cog.brown.edu/research/badrelab/research.html">David Badre</a>
