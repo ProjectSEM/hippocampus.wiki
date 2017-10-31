@@ -95,6 +95,8 @@ Here're some papers about...
 - <a href="https://scholar.google.com/citations?hl=en&user=BvqvoSgAAAAJ&view_op=list_works&sortby=pubdate">Daniel L. Schacter</a>
 
 - <a href="http://www.felipedebrigard.com/publications.html">De Brigard</a>
+    - <a href="http://people.duke.edu/~fd13/De_Brigard_etal_2013_NSY.pdf">Remembering what could have happened: Neural correlates of episodic counterfactual thinking</a>
+    - <a href="http://onlinelibrary.wiley.com/doi/10.1002/hipo.20695/epdf">Foreseeing the Future: Occurrence Probability of Imagined FutureEvents Modulates Hippocampal Activation</a>
 
 - <a href="http://ski.clps.brown.edu/">Michael J. Frank</a>
 
