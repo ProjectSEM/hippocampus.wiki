@@ -34,6 +34,7 @@ Here're some papers about...
 - <a href="https://arxiv.org/pdf/1606.04460.pdf"> Model-Free Episodic Control</a>
 - <a href="http://psycnet.apa.org/record/2004-12248-005">Doing Without Schema Hierarchies: A Recurrent Connectionist Approach to Normal and Impaired Routine Sequential Action</a>
 - <a href="http://www.pnas.org/content/107/16/7550.short">Persistent schema-dependent hippocampal-neocortical connectivity during memory encoding and postencoding rest in humans</a>
+- <a href="https://www.ncbi.nlm.nih.gov/pubmed/17412951">Schemas and memory consolidation</a>
 
 4. **Complementary Learning Systems**
 - <a href="https://web.stanford.edu/~jlmcc/papers/McCMcNaughtonOReilly95.pdf">Why There Are Complementary Learning Systems in the Hippocampus and Neocortex</a> (McClelland, et al., 1995)
