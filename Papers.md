@@ -17,6 +17,8 @@ Here're some papers about...
 
 - <a href="https://arxiv.org/pdf/1707.06203.pdf">Imagination-Augmented Agents for Deep Reinforcement Learning</a> (Weber, et al., 2017)
 
+- <a href="https://arxiv.org/pdf/1711.06761.pdf">Generation and Consolidation of Recollections for Efficient Deep Lifelong Learning</a>
+    - this is more similar to how I think about memory storage. I don't think we store indices for latent code though, I prefer a content addressable system 
 
 
 
