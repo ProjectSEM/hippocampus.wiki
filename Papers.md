@@ -75,6 +75,9 @@ Here're some papers about...
     - <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5407855/pdf/elife-17086.pdf">A map of abstract relational knowledge in the human hippocampal–entorhinal cortex</a> 
         - can we view neural representations of high-level stuff as a more complicated version of location representation? is there an underlying general principle for neural representation? 
 
+- attractor dynamics
+    - <a href="https://pdfs.semanticscholar.org/076c/6a46b49e3c168c51dc33afd184f76107ad99.pdf">Attractor dynamics in feedforward neural networks</a>
+
 6. **Some classic papers**
 - <a href="http://onlinelibrary.wiley.com/doi/10.1002/(SICI)1098-1063(1996)6:4%3C347::AID-HIPO1%3E3.0.CO;2-I/epdf"> Interneurons of hippocampus </a>
 - <a href="http://onlinelibrary.wiley.com/doi/10.1002/hipo.450040319/epdf"> Computational analysis of the role of hippcampus in memory</a>
