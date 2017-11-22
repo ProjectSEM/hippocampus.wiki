@@ -80,6 +80,12 @@ Here're some papers about...
 - attractor dynamics
     - <a href="https://pdfs.semanticscholar.org/076c/6a46b49e3c168c51dc33afd184f76107ad99.pdf">Attractor dynamics in feedforward neural networks</a>
 
+- retrieval-induced forgetting model 
+    - <a href="https://pdfs.semanticscholar.org/f0e3/d8938f6043bdf7291f0de8d4f3094d1e0a98.pdf">A Neural Network Model of Retrieval-Induced Forgetting</a>
+
+- event perception model 
+    - <a href="http://cseweb.ucsd.edu/~gary/cs200/w17/elman_1_27.pdf">A Model of Event Knowledge</a>
+
 6. **Some classic papers**
 - <a href="http://onlinelibrary.wiley.com/doi/10.1002/(SICI)1098-1063(1996)6:4%3C347::AID-HIPO1%3E3.0.CO;2-I/epdf"> Interneurons of hippocampus </a>
 - <a href="http://onlinelibrary.wiley.com/doi/10.1002/hipo.450040319/epdf"> Computational analysis of the role of hippcampus in memory</a>
