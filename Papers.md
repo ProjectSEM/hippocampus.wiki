@@ -10,6 +10,8 @@ Here're some papers about...
 
 - <a href="http://www.sciencedirect.com/science/article/pii/S0896627312009919">The Future of Memory: Remembering, Imagining, and the Brain</a> (Daniel L.Schacter et al., 2012)
 
+- <a href="https://pdfs.semanticscholar.org/6267/46c9881804bbcd592b43f75caa843d479e8e.pdf">Escaping the Past: Contributions of the Hippocampus to Future Thinking and Imagination</a>
+
 - <a href="https://www.nature.com/articles/nrn.2015.24.pdf">Anterior hippocampus: the anatomy of perception, imagination and episodic memory</a> (Zeidman & Maguire, 2015)
 
 - <a href="http://www.nslc.wustl.edu/courses/Bio3411/woolsey/Readings/Lecture11/Buckner%20et%20al%202008.pdf">The Brain’s Default Network Anatomy, Function, and Relevance to Disease</a> (Buckner et al., 2008)
@@ -19,7 +21,6 @@ Here're some papers about...
 
 - <a href="https://arxiv.org/pdf/1711.06761.pdf">Generation and Consolidation of Recollections for Efficient Deep Lifelong Learning</a>
     - this is more similar to how I think about memory storage. I don't think we store indices for latent code though, I prefer a content addressable system 
-
 
 
 2. **Cortical-hippocampal interaction**
