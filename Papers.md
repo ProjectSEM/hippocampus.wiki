@@ -4,21 +4,28 @@ Here're some papers about...
 
 1. **Episodic future simulation** 
 
-- <a href="http://www.pnas.org/content/104/5/1726.full">Patients with hippocampal amnesia cannot imagine new experiences</a> (Demis Hassabis et al., 2007)
-
 - <a href="http://rstb.royalsocietypublishing.org/content/364/1521/1263">The construction system of the brain</a> (Demis Hassabis, Eleanor A. Maguire, 2009)
 
 - <a href="http://www.sciencedirect.com/science/article/pii/S0896627312009919">The Future of Memory: Remembering, Imagining, and the Brain</a> (Daniel L.Schacter et al., 2012)
 
-- <a href="https://pdfs.semanticscholar.org/6267/46c9881804bbcd592b43f75caa843d479e8e.pdf">Escaping the Past: Contributions of the Hippocampus to Future Thinking and Imagination</a>
+- <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3815569/">Adaptive constructive processes and the future of memory</a>(Daniel L. Schacter, 2013)
 
-- <a href="https://www.nature.com/articles/nrn.2015.24.pdf">Anterior hippocampus: the anatomy of perception, imagination and episodic memory</a> (Zeidman & Maguire, 2015)
+- hippocampus 
+    - <a href="http://www.pnas.org/content/104/5/1726.full">Patients with hippocampal amnesia cannot imagine new experiences</a> (Demis Hassabis et al., 2007)
+    - <a href="http://www.pnas.org/content/108/11/E39">Role of the hippocampus in imagination and future thinking</a> (Eleanor A. Maguire and Demis Hassabis, 2011)
+    - <a href="http://www.annualreviews.org/doi/full/10.1146/annurev.psych.60.110707.163508?url_ver=Z39.88-2003&rfr_id=ori%3Arid%3Acrossref.org&rfr_dat=cr_pub%3Dpubmed">The Role of the Hippocampus in Prediction and Imagination</a>(Randy L. Buckner, 2010)
+    - <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3251274/">The Hippocampus and Imagining the Future: Where Do We Stand?</a>(Donna Rose Addis, and Daniel L. Schacter, 2011)
+    - <a href="https://www.nature.com/articles/nrn.2015.24.pdf">Anterior hippocampus: the anatomy of perception, imagination and episodic memory</a> (Zeidman & Maguire, 2015)
+    - <a href="https://pdfs.semanticscholar.org/6267/46c9881804bbcd592b43f75caa843d479e8e.pdf">Escaping the Past: Contributions of the Hippocampus to Future Thinking and Imagination</a> (Daniel L. Schacter, Donna Rose Addis, and Karl K. Szpunar, 2017)
 
-- <a href="http://www.annualreviews.org/doi/abs/10.1146/annurev-neuro-071013-014030?journalCode=neuro">The Brain's Default Mode Network</a>
+- DMN
+    - <a href="http://rstb.royalsocietypublishing.org/content/364/1521/1245">On the nature of medial temporal lobe contributions to the constructive simulation of future events</a>(Daniel L. Schacter, Donna Rose Addis, 2009)
+    - <a href="http://www.annualreviews.org/doi/abs/10.1146/annurev-neuro-071013-014030?journalCode=neuro">The Brain's Default Mode Network</a>
 
-- <a href="https://arxiv.org/pdf/1707.06203.pdf">Imagination-Augmented Agents for Deep Reinforcement Learning</a> (Weber, et al., 2017)
+- model 
+    - <a href="https://arxiv.org/pdf/1707.06203.pdf">Imagination-Augmented Agents for Deep Reinforcement Learning</a> (Weber, et al., 2017)
 
-- <a href="https://arxiv.org/pdf/1711.06761.pdf">Generation and Consolidation of Recollections for Efficient Deep Lifelong Learning</a>
+    - <a href="https://arxiv.org/pdf/1711.06761.pdf">Generation and Consolidation of Recollections for Efficient Deep Lifelong Learning</a>
     - this is more similar to how I think about memory storage. I don't think we store indices for latent code though, I prefer a content addressable system 
 
 
