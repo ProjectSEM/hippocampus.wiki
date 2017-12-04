@@ -25,7 +25,9 @@ Here're some papers about...
     - <a href="https://arxiv.org/pdf/1707.06203.pdf">Imagination-Augmented Agents for Deep Reinforcement Learning</a> (Weber, et al., 2017)
 
     - <a href="https://arxiv.org/pdf/1711.06761.pdf">Generation and Consolidation of Recollections for Efficient Deep Lifelong Learning</a>
-    - this is more similar to how I think about memory storage. I don't think we store indices for latent code though, I prefer a content addressable system 
+        - this is more similar to how I think about memory storage. I don't think we store indices for latent code though, I prefer a content addressable system 
+    - <a href="https://arxiv.org/abs/1705.10762">Generative Models of Visually Grounded Imagination</a>
+        - probably not a good neuro-cognitive model, but the computational detail might be informative... 
 
 
 2. **Cortical-hippocampal interaction**
