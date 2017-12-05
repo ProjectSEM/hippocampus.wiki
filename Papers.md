@@ -18,9 +18,9 @@ Here're some papers about...
     - <a href="https://pdfs.semanticscholar.org/6267/46c9881804bbcd592b43f75caa843d479e8e.pdf">Escaping the Past: Contributions of the Hippocampus to Future Thinking and Imagination</a> (Daniel L. Schacter, Donna Rose Addis, and Karl K. Szpunar, 2017)
 
 - DMN
-    - <a href="http://rstb.royalsocietypublishing.org/content/364/1521/1245">On the nature of medial temporal lobe contributions to the constructive simulation of future events</a>(Daniel L. Schacter, Donna Rose Addis, 2009)
-    - <a href="http://www.annualreviews.org/doi/abs/10.1146/annurev-neuro-071013-014030?journalCode=neuro">The Brain's Default Mode Network</a>
-    - <a href="https://www.nature.com/articles/s41562-017-0244-9">The default network and the combination of cognitive processes that mediate self-generated thought</a>
+    - <a href="http://rstb.royalsocietypublishing.org/content/364/1521/1245">On the nature of medial temporal lobe contributions to the constructive simulation of future events</a> (Daniel L. Schacter, Donna Rose Addis, 2009)
+    - <a href="http://www.annualreviews.org/doi/abs/10.1146/annurev-neuro-071013-014030?journalCode=neuro">The Brain's Default Mode Network</a> (Marcus E. Raichle, 2015)
+    - <a href="https://www.nature.com/articles/s41562-017-0244-9">The default network and the combination of cognitive processes that mediate self-generated thought</a> (Vadim Axelrod, Geraint Rees & Moshe Bar, 2017)
 
 - model 
     - <a href="https://arxiv.org/pdf/1707.06203.pdf">Imagination-Augmented Agents for Deep Reinforcement Learning</a> (Weber, et al., 2017)
@@ -33,7 +33,9 @@ Here're some papers about...
 
 2. **Cortical-hippocampal interaction**
 
-- <a href="http://compmemweb.princeton.edu/wp/wp-content/uploads/2016/11/accessing-real-life-episodic-information-from-minutes-versus-hours-earlier-modulates-hippocampal-and-high-order-cortical-dynamics.pdf">Accessing Real-Life Episodic Information from Minutes versus Hours Earlier Modulates Hippocampal and High-Order Cortical Dynamics</a> (Chen et al., 2015): Hippocampus fills the "gaps" during prediction. Cortical-hippocampus connectivity correlates with ISC 
+- <a href="http://compmemweb.princeton.edu/wp/wp-content/uploads/2016/11/accessing-real-life-episodic-information-from-minutes-versus-hours-earlier-modulates-hippocampal-and-high-order-cortical-dynamics.pdf">Accessing Real-Life Episodic Information from Minutes versus Hours Earlier Modulates Hippocampal and High-Order Cortical Dynamics</a> (Chen et al., 2015)
+    - Hippocampus stores the key-values bindings and fills the "gaps" during prediction? 
+    - Cortical-hippocampus connectivity correlates with ISC 
 
     - <a href="https://www.biorxiv.org/content/biorxiv/early/2017/09/06/185231.full.pdf"> The Sync/deSync model: How a synchronized hippocampus and a desynchronized neocortex code memories </a> 
         - might be a good perspective to consider cortical-hippocampus connectivity 
