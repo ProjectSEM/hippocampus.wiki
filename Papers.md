@@ -20,6 +20,7 @@ Here're some papers about...
 - DMN
     - <a href="http://rstb.royalsocietypublishing.org/content/364/1521/1245">On the nature of medial temporal lobe contributions to the constructive simulation of future events</a>(Daniel L. Schacter, Donna Rose Addis, 2009)
     - <a href="http://www.annualreviews.org/doi/abs/10.1146/annurev-neuro-071013-014030?journalCode=neuro">The Brain's Default Mode Network</a>
+    - <a href="https://www.nature.com/articles/s41562-017-0244-9">The default network and the combination of cognitive processes that mediate self-generated thought</a>
 
 - model 
     - <a href="https://arxiv.org/pdf/1707.06203.pdf">Imagination-Augmented Agents for Deep Reinforcement Learning</a> (Weber, et al., 2017)
