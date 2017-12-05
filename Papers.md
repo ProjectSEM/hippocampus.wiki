@@ -63,12 +63,13 @@ Here're some papers about...
     - <a href="http://compmemweb.princeton.edu/wp/wp-content/uploads/2016/11/modeling-hippocampal-and-neocortical-contributions-to-recognition-memory.pdf">Modeling Hippocampal and Neocortical Contributions to Recognition Memory: A CLS Approach</a> (Norman and O’Reilly, 2003)
     - <a href="http://compmemweb.princeton.edu/wp/wp-content/uploads/2016/11/methods-for-reducing-interference-in-the-complementary-learning-systems-model.pdf">Methods for reducing interference in the CLS model: Oscillating inhibition and autonomous memory rehearsal</a> (Norman, et al, 2005)
     - <a href="http://compmemweb.princeton.edu/wp/wp-content/uploads/2016/11/how-hippocampus-and-cortex-contribute-to-recognition-memory.pdf">How Hippocampus and Cortex Contribute to Recognition Memory: Revisiting CLS</a> (Norman, 2010)
+    - <a href="http://rstb.royalsocietypublishing.org/content/372/1711/20160049.long">Complementary learning systems within the hippocampus</a> (Schapiro, et al., 2016)
 
 - review 
     - <a href="http://compmemweb.princeton.edu/wp/wp-content/uploads/2016/11/hippocampal-and-neocortical-contributions-to-memory.pdf">Hippocampal and neocortical contributions to memory: advances in the CLS framework</a>(O’Reilly and Norman, 2003)
     - <a href="http://onlinelibrary.wiley.com/doi/10.1111/j.1551-6709.2011.01214.x/epdf">Complementary Learning Systems</a> (O’Reilly, et al., 2014)
     - <a href="http://www.cell.com/trends/cognitive-sciences/pdf/S1364-6613(16)30043-2.pdf">What Learning Systems do Intelligent Agents Need? Complementary Learning Systems Theory Updated</a> (Kumaran, et al., 2016)
-- <a href="http://rstb.royalsocietypublishing.org/content/372/1711/20160049.long">Complementary learning systems within the hippocampus</a> (Schapiro, et al., 2016)
+
 
 
 
