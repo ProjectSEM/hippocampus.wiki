@@ -22,7 +22,7 @@ Here're some papers about...
     - <a href="http://www.annualreviews.org/doi/abs/10.1146/annurev-neuro-071013-014030?journalCode=neuro">The Brain's Default Mode Network</a> (Marcus E. Raichle, 2015)
     - <a href="https://www.nature.com/articles/s41562-017-0244-9">The default network and the combination of cognitive processes that mediate self-generated thought</a> (Vadim Axelrod, Geraint Rees & Moshe Bar, 2017)
 
-- model 
+- models
     - <a href="https://arxiv.org/pdf/1707.06203.pdf">Imagination-Augmented Agents for Deep Reinforcement Learning</a> (Weber, et al., 2017)
 
     - <a href="https://arxiv.org/pdf/1711.06761.pdf">Generation and Consolidation of Recollections for Efficient Deep Lifelong Learning</a>
@@ -36,6 +36,9 @@ Here're some papers about...
     - <a href="http://compmemweb.princeton.edu/wp/wp-content/uploads/2016/11/accessing-real-life-episodic-information-from-minutes-versus-hours-earlier-modulates-hippocampal-and-high-order-cortical-dynamics.pdf">Accessing Real-Life Episodic Information from Minutes versus Hours Earlier Modulates Hippocampal and High-Order Cortical Dynamics</a> (Chen et al., 2015)
         - Hippocampus stores the key-values bindings and fills the "gaps" during prediction? 
         - Cortical-hippocampus connectivity correlates with ISC 
+
+    - <a href="http://www.pnas.org/content/107/16/7550.short">Persistent schema-dependent hippocampal-neocortical connectivity during memory encoding and postencoding rest in humans</a> (Marlieke T. R. van Kesteren, Guillén Fernández, David G. Norris, and Erno J. Hermans, 2009)
+
 - models
     - <a href="https://www.biorxiv.org/content/biorxiv/early/2017/09/06/185231.full.pdf"> The Sync/deSync model: How a synchronized hippocampus and a desynchronized neocortex code memories </a> 
         - might be a good perspective to consider cortical-hippocampus connectivity 
@@ -46,22 +49,26 @@ Here're some papers about...
 
 
 3. **Episodic control and Schema**
-- <a href="http://papers.nips.cc/paper/3311-hippocampal-contributions-to-control-the-third-way.pdf">Hippocampal Contributions to Control: The Third Way</a>
-- <a href="https://arxiv.org/pdf/1703.01988.pdf">Neural Episodic Control</a>
-- <a href="https://arxiv.org/pdf/1606.04460.pdf"> Model-Free Episodic Control</a>
-- <a href="http://psycnet.apa.org/record/2004-12248-005">Doing Without Schema Hierarchies: A Recurrent Connectionist Approach to Normal and Impaired Routine Sequential Action</a>
-- <a href="http://www.pnas.org/content/107/16/7550.short">Persistent schema-dependent hippocampal-neocortical connectivity during memory encoding and postencoding rest in humans</a>
 - <a href="https://www.ncbi.nlm.nih.gov/pubmed/17412951">Schemas and memory consolidation</a>
+- models 
+    - <a href="http://papers.nips.cc/paper/3311-hippocampal-contributions-to-control-the-third-way.pdf">Hippocampal Contributions to Control: The Third Way</a>
+    - <a href="https://arxiv.org/pdf/1703.01988.pdf">Neural Episodic Control</a>
+    - <a href="https://arxiv.org/pdf/1606.04460.pdf"> Model-Free Episodic Control</a>
+    - <a href="http://psycnet.apa.org/record/2004-12248-005">Doing Without Schema Hierarchies: A Recurrent Connectionist Approach to Normal and Impaired Routine Sequential Action</a>
+
 
 4. **Complementary Learning Systems**
-- <a href="https://web.stanford.edu/~jlmcc/papers/McCMcNaughtonOReilly95.pdf">Why There Are Complementary Learning Systems in the Hippocampus and Neocortex</a> (McClelland, et al., 1995)
-- <a href="http://onlinelibrary.wiley.com/doi/10.1111/j.1551-6709.2011.01214.x/epdf">Complementary Learning Systems</a> (O’Reilly, et al., 2014)
-- <a href="http://www.cell.com/trends/cognitive-sciences/pdf/S1364-6613(16)30043-2.pdf">What Learning Systems do Intelligent Agents Need? Complementary Learning Systems Theory Updated</a> (Kumaran, et al., 2016)
+
+    - <a href="https://web.stanford.edu/~jlmcc/papers/McCMcNaughtonOReilly95.pdf">Why There Are Complementary Learning Systems in the Hippocampus and Neocortex</a> (McClelland, et al., 1995)
+    - <a href="http://compmemweb.princeton.edu/wp/wp-content/uploads/2016/11/modeling-hippocampal-and-neocortical-contributions-to-recognition-memory.pdf">Modeling Hippocampal and Neocortical Contributions to Recognition Memory: A CLS Approach</a> (Norman and O’Reilly, 2003)
+    - <a href="http://compmemweb.princeton.edu/wp/wp-content/uploads/2016/11/methods-for-reducing-interference-in-the-complementary-learning-systems-model.pdf">Methods for reducing interference in the CLS model: Oscillating inhibition and autonomous memory rehearsal</a> (Norman, et al, 2005)
+    - <a href="http://compmemweb.princeton.edu/wp/wp-content/uploads/2016/11/how-hippocampus-and-cortex-contribute-to-recognition-memory.pdf">How Hippocampus and Cortex Contribute to Recognition Memory: Revisiting CLS</a> (Norman, 2010)
+
+- review 
+    - <a href="http://compmemweb.princeton.edu/wp/wp-content/uploads/2016/11/hippocampal-and-neocortical-contributions-to-memory.pdf">Hippocampal and neocortical contributions to memory: advances in the CLS framework</a>(O’Reilly and Norman, 2003)
+    - <a href="http://onlinelibrary.wiley.com/doi/10.1111/j.1551-6709.2011.01214.x/epdf">Complementary Learning Systems</a> (O’Reilly, et al., 2014)
+    - <a href="http://www.cell.com/trends/cognitive-sciences/pdf/S1364-6613(16)30043-2.pdf">What Learning Systems do Intelligent Agents Need? Complementary Learning Systems Theory Updated</a> (Kumaran, et al., 2016)
 - <a href="http://rstb.royalsocietypublishing.org/content/372/1711/20160049.long">Complementary learning systems within the hippocampus</a> (Schapiro, et al., 2016)
-- <a href="http://compmemweb.princeton.edu/wp/wp-content/uploads/2016/11/hippocampal-and-neocortical-contributions-to-memory.pdf">Hippocampal and neocortical contributions to memory: advances in the CLS framework</a>(O’Reilly and Norman, 2003)
-- <a href="http://compmemweb.princeton.edu/wp/wp-content/uploads/2016/11/modeling-hippocampal-and-neocortical-contributions-to-recognition-memory.pdf">Modeling Hippocampal and Neocortical Contributions to Recognition Memory: A CLS Approach</a> (Norman and O’Reilly, 2003)
-- <a href="http://compmemweb.princeton.edu/wp/wp-content/uploads/2016/11/methods-for-reducing-interference-in-the-complementary-learning-systems-model.pdf">Methods for reducing interference in the CLS model: Oscillating inhibition and autonomous memory rehearsal</a> (Norman, et al, 2005)
-- <a href="http://compmemweb.princeton.edu/wp/wp-content/uploads/2016/11/how-hippocampus-and-cortex-contribute-to-recognition-memory.pdf">How Hippocampus and Cortex Contribute to Recognition Memory: Revisiting CLS</a> (Norman, 2010)
 
 
 
