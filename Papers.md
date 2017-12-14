@@ -1,7 +1,5 @@
 Welcome to the hippocampus wiki!
 
-Here're some papers about...
-
 1. **Episodic future simulation** 
 
 - <a href="http://rstb.royalsocietypublishing.org/content/364/1521/1263">The construction system of the brain</a> (Demis Hassabis, Eleanor A. Maguire, 2009)
